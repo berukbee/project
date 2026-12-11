@@ -19,7 +19,14 @@ API_URL = os.getenv("RCTIPLUS_API_URL") or (
     "https://toutatis.rctiplus.com/video/live/api/v1/live/{}/url"
 )
 API_KEY = os.getenv("RCTIPLUS_API_KEY") or "jFFhGYfZzrEgaPIGmFOVttQzCNbvqJHb"
-FALLBACK_TOKEN = os.getenv("RCTIPLUS_FALLBACK_TOKEN") or None
+FALLBACK_TOKEN = os.getenv("RCTIPLUS_FALLBACK_TOKEN") or (
+    "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9."
+    "eyJ2aWQiOjAsInRva2VuIjoiMjM0OTM2NGE5ZTgzMjQ1NyIs"
+    "InBsIjoibXdlYiIsImRldmljZV9pZCI6IjJkYmQwZDJiLWRj"
+    "MTYtNGIwOS1iYTA1LWUwYjQzNzc5NDhkOSIsImx0eXBlIjoi"
+    "IiwiaWF0IjoxNzcyMTU5NDMyfQ."
+    "F_CwnDc1Bpen9o7uJNTP1lCqwcHMbY48rZOftlRYLC0"
+)
 
 CHANNELS = [
     {"api_id": 1, "name": "RCTI", "logo": "https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png"},
