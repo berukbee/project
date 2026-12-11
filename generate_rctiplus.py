@@ -13,17 +13,13 @@ load_dotenv()
 # ========== KONFIGURASI ==========
 OUTPUT_DIR = "playlists"
 OUTPUT_FILE = "rctiplus.m3u"
-BASE_URL = "https://www.rctiplus.com"
+BASE_URL = "https://m.rctiplus.com"
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
-API_URL = os.getenv("RCTIPLUS_API_URL")
-API_KEY = os.getenv("RCTIPLUS_API_KEY")
-FALLBACK_TOKEN = os.getenv("RCTIPLUS_FALLBACK_TOKEN")
-
-if not API_KEY:
-    logging.error("❌ RCTIPLUS_API_KEY tidak ditemukan!")
-    logging.error("   Local: pastikan ada di .env")
-    logging.error("   CI/CD: pastikan di GitHub Secrets")
-    sys.exit(1)
+API_URL = os.getenv("RCTIPLUS_API_URL") or (
+    "https://toutatis.rctiplus.com/video/live/api/v1/live/{}/url"
+)
+API_KEY = os.getenv("RCTIPLUS_API_KEY") or "jFFhGYfZzrEgaPIGmFOVttQzCNbvqJHb"
+FALLBACK_TOKEN = os.getenv("RCTIPLUS_FALLBACK_TOKEN") or None
 
 CHANNELS = [
     {"api_id": 1, "name": "RCTI", "logo": "https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png"},
