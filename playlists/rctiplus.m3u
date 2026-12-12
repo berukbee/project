@@ -1,22 +1,17 @@
 #EXTM3U
-# Generated: 2026-12-11 16:28:58
+# Generated: 2026-12-12 13:19:17
 
 #EXTINF:-1 tvg-id="RCTI" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1797017333-8f8ef8554a79df1b09d451fccfb4fcaf-0-116d42270b6467d33eed68dca72644ef
-
-#EXTINF:-1 tvg-id="MNCTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
-#EXTVLCOPT:http-referrer=https://m.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8?auth_key=1797042534-46aab1bd629f7350863d10c787c5cf4e-0-2368e801e3bbd240c5feed98509a7d25
+https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1797092356-d4a07b20524b0dda0d021b6b60752490-0-837a705faaf123a3bce438424affc18e
 
 #EXTINF:-1 tvg-id="GTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1797017337-73531f28be6209cd5505ff86f1062abb-0-45a902d5f8d2e06f3939b22d3de3131e
+https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1797092357-9b7c9ed8d42ceb7632fd416dadfac787-0-fd075f118b753e01d78a0cd8e443e8e9
 
 #EXTINF:-1 tvg-id="iNews" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1797017338-1ebaeff821b59d0e8648904b68938ee9-0-f02afe5292f156c3cd4985120c590f66
+https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1797092357-6e5f51d8e40441a542d1b50e2fbe24de-0-4f9f679b2e70073f6f9bd8ba4a5bbf50
