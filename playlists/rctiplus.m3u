@@ -1,22 +1,22 @@
 #EXTM3U
-# Generated: 2026-12-14 03:03:42
+# Generated: 2026-12-15 09:20:25
 
 #EXTINF:-1 tvg-id="RCTI" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1797228221-05d4f6afa750577345afd68452005870-0-53edc5e122587d9a4a174c3279f84a0e
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797362424~hmac=5ab15cbd627944343fe868305d543b767a3568aa832545643b2a2cea60ad7b1a
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8?auth_key=1797253422-0a302d50b2c4e4997ec43ae5781cef89-0-6904c220a9400601f805cdf29e8d20ca
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797362424~hmac=5c689e0625f671cc164a8ea0969fbeb4db5e6b399332e353b9f0a9711fbf6804
 
 #EXTINF:-1 tvg-id="GTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1797228222-56242405167eddab0d20e1631db8784a-0-912570c7d6151e5c330d4999a1babd48
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1797362424~hmac=e022c9037ce242cc60dfcdf19398d50e85a7601f23f7de11de825e02aab47acf
 
 #EXTINF:-1 tvg-id="iNews" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1797228222-5a5523cb36b7686d17f688b6295ad33c-0-b4db8c0e95eee26be35525b8021c4634
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797362425~hmac=444716ecd5a80126da34a4293fcae351824222230b3cb389ce4d15e9a2f0a2af
