@@ -1,22 +1,17 @@
 #EXTM3U
-# Generated: 2026-12-18 03:36:22
+# Generated: 2026-12-18 17:15:34
 
 #EXTINF:-1 tvg-id="RCTI" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797600981~hmac=b188bb9dbbf64898b18a64f01322f4cc540be722b278fbc7e86f55decd2c7d7b
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797650133~hmac=f8e7760a854d65e9de695f1e55358a603ec64eba71d5fc10dadb71eaebcc9e8f
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797600981~hmac=0a45e50814d21658115c88f564cd708206ff81e8338a5f2e7f79efcb53f5ee74
-
-#EXTINF:-1 tvg-id="GTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
-#EXTVLCOPT:http-referrer=https://m.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1797600982~hmac=6132657bf035e2669d28b61d77bc65a732db54609e9b255d395918f6f4bdd995
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797650133~hmac=6434663b524d91f0871f4e1775fe9b5aa5eb96efaa73c390b94a7514782bc3a6
 
 #EXTINF:-1 tvg-id="iNews" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797600982~hmac=9a54c1fb2ee87818fede1f8cd1bd24dd4b4cda1096f715a266d6766bcd338eb9
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797650134~hmac=91333d77b76c13c14bf0c0460bee5aab679330deec97de439e6cda245d9856ee
