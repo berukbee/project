@@ -1,17 +1,22 @@
 #EXTM3U
-# Generated: 2026-12-18 17:15:34
+# Generated: 2026-12-19 03:30:53
 
 #EXTINF:-1 tvg-id="RCTI" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797650133~hmac=f8e7760a854d65e9de695f1e55358a603ec64eba71d5fc10dadb71eaebcc9e8f
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797687052~hmac=00c76286e3e402d1f00857bf9b78f79aadef0b3491dfd174b77cc0016a4ad98a
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797650133~hmac=6434663b524d91f0871f4e1775fe9b5aa5eb96efaa73c390b94a7514782bc3a6
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797687052~hmac=891879f036a6b6acb5cac01d10f30c323750fea3d377e102aa68ccef8b61be4d
+
+#EXTINF:-1 tvg-id="GTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
+#EXTVLCOPT:http-referrer=https://m.rctiplus.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1797687052~hmac=1b405ceedddf46daf653e99c89286e66f8de6e9d41c3ad83ff94ca8feb93b526
 
 #EXTINF:-1 tvg-id="iNews" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797650134~hmac=91333d77b76c13c14bf0c0460bee5aab679330deec97de439e6cda245d9856ee
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797687053~hmac=f06638f3426cc734bc47f0ad6f05660c37c4f9cd147e744c74b2bddb0926f38e
